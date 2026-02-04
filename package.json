@@ -1,0 +1,17 @@
+{
+  "name": "usdc-decoder",
+  "version": "1.0.0",
+  "description": "Decode and explain USDC transactions in plain language",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  },
+  "author": "occydefi",
+  "license": "MIT"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "usdc-decoder",
+  "version": "1.0.0",
+  "description": "Decode and explain USDC transactions in plain language. Supports Base, Ethereum, Solana, and other chains.",
+  "author": "occydefi",
+  "homepage": "https://github.com/occydefi/usdc-decoder",
+  "tags": ["usdc", "circle", "transactions", "decoder", "explainer"],
+  "endpoints": {
+    "decode": {
+      "method": "POST",
+      "path": "/api/decode",
+      "description": "Decode a USDC transaction and explain what happened",
+      "parameters": {
+        "txHash": "Transaction hash to decode",
+        "chain": "Chain name (base, ethereum, solana, polygon)"
+      }
+    },
+    "balance": {
+      "method": "GET",
+      "path": "/api/balance",
+      "description": "Get USDC balance for an address",
+      "parameters": {
+        "address": "Wallet address",
+        "chain": "Chain name"
+      }
+    }
+  }
+}
